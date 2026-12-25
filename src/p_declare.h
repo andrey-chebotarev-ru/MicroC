@@ -1,0 +1,1 @@
+void d_Declare (code_t*, var_t*, int*, int*, int, int);

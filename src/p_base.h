@@ -1,0 +1,17 @@
+//void b_Error ();
+void b_error (const char*, ...);
+void b_AddByte (code_t*, int);
+void b_AddInt (code_t*, int);
+void b_AddFloat (code_t* c, float);
+void b_AddIntP (code_t*, int, int);
+void b_AddStp (code_t*, int);
+int b_FindType ();
+int b_FindVar ();
+int b_FindLocVar ();
+int b_FindMember (int);
+int b_FindFunc (char*);
+void b_CheckIdent (var_t*, int, int);
+int b_VarSize (var_t*);
+char* b_GetExpInfo (exp_t*);
+char* b_GetVarInfo (var_t*);
+char* b_GetFuncInfo (int);
